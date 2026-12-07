@@ -23,3 +23,5 @@ Tools included
 **Utils: Material Manager** – Takes an existing material and creates a set of material instances based on a predefined colour palette. Allows you to configure your own palettes with different numbers of colours. Use to create quick colour alternatives of materials.
 
 **DataTypes: Range** – A simple wrapper for two other variables if regularly working with them in pairs as a min and max. Includes editor widgets to improve UI. Currently supports int, float, vector2, vector3.
+
+**XR Auto Camera** – Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
