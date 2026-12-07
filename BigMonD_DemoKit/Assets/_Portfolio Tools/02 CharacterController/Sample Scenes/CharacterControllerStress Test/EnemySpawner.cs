@@ -8,6 +8,10 @@ public class EnemySpawner : MonoBehaviour
 
     private void Start()
     {
+        CreateEnemies();
+    }
+    void CreateEnemies()
+    {
         if (count <= 0) return;
 
         if (enemyPrefab == null)
@@ -27,7 +31,12 @@ public class EnemySpawner : MonoBehaviour
 
         for (int i = 0; i < count; i++)
         {
+            
+
+            // Choose a random triangle
             int index = Random.Range(0, triangleCount) * 3;
+
+            //Select the vertices of the triangle
             Vector3 a = mesh.vertices[mesh.indices[index]];
             Vector3 b = mesh.vertices[mesh.indices[index + 1]];
             Vector3 c = mesh.vertices[mesh.indices[index + 2]];
@@ -42,7 +51,7 @@ public class EnemySpawner : MonoBehaviour
             }
 
             Vector3 position = a + u * (b - a) + v * (c - a);
-            Instantiate(enemyPrefab, position, Quaternion.identity);
+            Instantiate(enemyPrefab, position, Quaternion.identity, transform);
         }
     }
 }
