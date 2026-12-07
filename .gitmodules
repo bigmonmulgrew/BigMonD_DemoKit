@@ -1,3 +1,6 @@
 [submodule "UnityProjects/Derbyshire"]
 	path = UnityProjects/Derbyshire
 	url = https://github.com/bigmonmulgrew/Derbyshire.git
+[submodule "WebProjects/UniversityEventsViewer"]
+	path = WebProjects/UniversityEventsViewer
+	url = https://github.com/bigmonmulgrew/UniversityEventsDisplay.git
