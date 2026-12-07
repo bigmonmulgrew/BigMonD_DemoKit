@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Readme : MonoBehaviour
+public class ReadmeBox : MonoBehaviour
 {
 #if UNITY_EDITOR
     [SerializeField, TextArea(8, 20)]
@@ -10,12 +10,12 @@ public class Readme : MonoBehaviour
 
     private void Reset()
     {
-        ReadmeEditorUtility.MoveReadmeBelowTransform(this);
+        ReadmeBoxEditorUtility.MoveReadmeBelowTransform(this);
     }
 
     private void OnValidate()
     {
-        ReadmeEditorUtility.MoveReadmeBelowTransform(this);
+        ReadmeBoxEditorUtility.MoveReadmeBelowTransform(this);
     }
 #endif
 }

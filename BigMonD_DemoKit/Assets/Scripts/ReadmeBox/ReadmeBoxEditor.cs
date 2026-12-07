@@ -4,8 +4,8 @@ using UnityEditor;
 using UnityEditorInternal;
 using UnityEngine;
 
-[CustomEditor(typeof(Readme))]
-public class ReadmeEditor : Editor
+[CustomEditor(typeof(ReadmeBox))]
+public class ReadmeBoxEditor : Editor
 {
     const int INSPECTOR_FONT_SIZE = 16; // adjust as needed
     private bool isEditing;
@@ -99,9 +99,9 @@ public class ReadmeEditor : Editor
     }
 }
 
-public static class ReadmeEditorUtility
+public static class ReadmeBoxEditorUtility
 {
-    public static void MoveReadmeBelowTransform(Readme readme)
+    public static void MoveReadmeBelowTransform(ReadmeBox readme)
     {
         if (readme == null)
         {
