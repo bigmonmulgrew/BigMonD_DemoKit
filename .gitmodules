@@ -34,3 +34,6 @@
 [submodule "WebProjects/Year3Dis_AIGroupChat"]
 	path = WebProjects/Year3Dis_AIGroupChat
 	url = https://github.com/bigmonmulgrew/Year3Dis_AIGroupChat.git
+[submodule "WebProjects/Year3-Frontiers-of-AI"]
+	path = WebProjects/Year3-Frontiers-of-AI
+	url = https://github.com/bigmonmulgrew/Year3-Frontiers-of-AI.git
