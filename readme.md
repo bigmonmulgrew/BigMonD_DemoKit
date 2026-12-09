@@ -135,6 +135,10 @@ This project is a teaching sample used to show building the same project in C#, 
 ---
 A scale model of the solar system in Unity including syncronised orbits and child bodies. Beware the scale makes objects difficult to see when zoomed out far enough to see more than one object.
 
+**Procedural Planet**
+---
+This is an experiment in generating a runtime modifyable planet mesh similar to that used the in 3D version of the polulous game.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
