@@ -54,9 +54,13 @@ Pulls data from ordinance survey and other free online APIs to build a 3D repres
 
 **Artificial Audio Sampling** – This project builds a library of audio samples with different characteristics, allowing a specified resolution/accuracy. This library can then be used to process a real audio file and create a new one built from entirely artificial and prerecorded audio samples. Using a high resolution library these are indistinguishable to the average user on standard audio equipment. This provides no practical function on its own and exists to allow easy experimentation with different methods of creating artificial audio or distorting audio to make it sound artificial while maintaining the human ability to add emotion to the delivery.
 
-**3LM Template** – This is a starter research prototype created to reduce the work needed to setup a local large language model. It contains a docker stack and some automation tools to make setup trivial. It includes a web interface to talk to the LLM. The app also has comments in two places to suggest ideal palaces to insert additional processing. It works out of the box to get a local agent working in a web interface.
+**3LM Template**
+<p align="center"><img src="Images/3LMTemplate.jpg" alt="Local Large Language Model Template" width="500"></p>
+This is a starter research prototype created to reduce the work needed to setup a local large language model. It contains a docker stack and some automation tools to make setup trivial. It includes a web interface to talk to the LLM. The app also has comments in two places to suggest ideal palaces to insert additional processing. It works out of the box to get a local agent working in a web interface.
 
-**3LM BigMonD** – This an extension of my 3LM template which extends it for my own daily needs including multiple model selection, agentic flows, out of hours task processing including time budgeting, file workspace, tool calls, local and online database storage, shared user projects and different RAG testing options.
+**3LM BigMonD**
+<p align="center"><img src="Images/3LMBigMonD.jpg" alt="Local Large Language Model BigMonD extension" width="500"></p>
+This an extension of my 3LM template which extends it for my own daily needs including multiple model selection, agentic flows, out of hours task processing including time budgeting, file workspace, tool calls, local and online database storage, shared user projects and different RAG testing options.
 
 **Lexical Analysis** – This project provides a toolkit to analyse text conversations and produce reporting and analytics to allow measurement and comparison of the types, strength and styles or relationships between participants.
 
