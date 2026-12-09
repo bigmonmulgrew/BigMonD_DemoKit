@@ -28,3 +28,6 @@
 [submodule "UnityProjects/CameraFocusTest"]
 	path = UnityProjects/CameraFocusTest
 	url = https://github.com/bigmonmulgrew/CameraFocusTest.git
+[submodule "WebProjects/DerbyGPT_3"]
+	path = WebProjects/DerbyGPT_3
+	url = https://github.com/bigmonmulgrew/DerbyGPT_3.git
