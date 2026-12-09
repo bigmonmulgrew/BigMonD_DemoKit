@@ -40,3 +40,6 @@
 [submodule "UnityProjects/AbstractVR"]
 	path = UnityProjects/AbstractVR
 	url = https://github.com/bigmonmulgrew/AbstractVR.git
+[submodule "UnityProjects/Music"]
+	path = UnityProjects/Music
+	url = https://github.com/bigmonmulgrew/Music.git

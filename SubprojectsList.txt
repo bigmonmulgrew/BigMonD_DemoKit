@@ -18,3 +18,4 @@
 "AI Group Chat"  "WebProjects/Year3Dis_AIGroupChat"
 "AI System Prep and reporting Tool"  "WebProjects/Year3-Frontiers-of-AI"
 "VR Stroke GRASP"  "UnityProjects/AbstractVR"
+"Music, Audio sequence Processing"  "UnityProjects/Music"
