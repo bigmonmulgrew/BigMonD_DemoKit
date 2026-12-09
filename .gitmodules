@@ -4,3 +4,6 @@
 [submodule "WebProjects/UniversityEventsViewer"]
 	path = WebProjects/UniversityEventsViewer
 	url = https://github.com/bigmonmulgrew/UniversityEventsDisplay.git
+[submodule "UnityProjects/SpookyLighting"]
+	path = UnityProjects/SpookyLighting
+	url = https://github.com/bigmonmulgrew/Spooky-Lighting.git

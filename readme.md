@@ -1,8 +1,10 @@
 This repository serves as a protfolio for David Mulgrew, otherwise known as BigMonMulgrew or BigMonD.
 
+Many projects are linked as Git submodules and are not downloaded automatically.
+
 The main attraction is a Unity project that can be found in the folder **BigMonD\_DemoKit** which ccontains a collection of tools available for Unity Engine. For individual tool readme check the readme folder for a more detailed description.
 
-See folder BigMonD\_DemoKit for the Unity project. Projects imported for 
+See folder BigMonD\_DemoKit for the Unity project. Projects imported for
 
 All tools are commented at points of developer integration with instructions and provide scene and object samples. If there are no comments it is not intended that the tool be edited.
 
@@ -10,7 +12,7 @@ Tools included
 
 **Utils: Debugger** - Extends Unity's Debugging toolkit to give more options including file, screen and remote logging. Also triggers Unity’s own debug logger for consistency.
 
-**Utils: Pool Manager** – An object pooling system. Similar to Unity’s pool manager system but includes an experimental prototype to build pools dynamically based on object configuration allowing non-prefabbed objects with duplicates to be pooled. 
+**Utils: Pool Manager** – An object pooling system. Similar to Unity’s pool manager system but includes an experimental prototype to build pools dynamically based on object configuration allowing non-prefabbed objects with duplicates to be pooled.
 
 **ReadMe box** – A component that adds a small readme field to gameobjects which sorts automatically to the top, just under transform. This allows notes to be left for other developers and improves the visibility
 
@@ -25,3 +27,7 @@ Tools included
 **DataTypes: Range** – A simple wrapper for two other variables if regularly working with them in pairs as a min and max. Includes editor widgets to improve UI. Currently supports int, float, vector2, vector3.
 
 **XR Auto Camera** – Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
+
+**Automated Lighting Baking** – Allow Shadowing of local geometry around a light such as the lamp shade to be baked and then applied in a way it appears realtime in engine. Includes tools to automate parts of the process while allowing finer grained control where needed
+
+**Real World Map Generator** – Pulls data from ordinance survey and other free online APIs to build a 3D representation of the real world. This is a MVP proof of concept for several future projects that use automated map building or augmented reality.

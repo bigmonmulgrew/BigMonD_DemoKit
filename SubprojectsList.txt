@@ -1,0 +1,9 @@
+# This file structure uses # for comments and these lines will be ignored.
+# There is one entry per lines
+# Each line has Name of tool or project, it must be in quotes if it contains spacces.
+# The second entry on each line is the location, relative to
+# Empty lines are also ignored. 
+
+"Real World Map Generator"  UnityProjects\Derbyshire
+"Automated Lighting Baking" UnityProjects\SpookyLighting
+"University Events Viewer"  WebProjects\UniversityEventsViewer
