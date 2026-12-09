@@ -15,3 +15,4 @@
 "TODO app"  "WebProjects/todoApp"
 "Camera Focus Test"  "UnityProjects/CameraFocusTest"
 "DerbyGPT 3"  "WebProjects/DerbyGPT_3"
+"AI Group Chat"  "WebProjects/Year3Dis_AIGroupChat"

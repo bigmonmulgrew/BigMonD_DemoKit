@@ -31,3 +31,6 @@
 [submodule "WebProjects/DerbyGPT_3"]
 	path = WebProjects/DerbyGPT_3
 	url = https://github.com/bigmonmulgrew/DerbyGPT_3.git
+[submodule "WebProjects/Year3Dis_AIGroupChat"]
+	path = WebProjects/Year3Dis_AIGroupChat
+	url = https://github.com/bigmonmulgrew/Year3Dis_AIGroupChat.git
