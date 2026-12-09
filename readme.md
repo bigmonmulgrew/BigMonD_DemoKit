@@ -147,6 +147,10 @@ This project demonstrates the minimum viable product of setting up a custom rela
 ---
 This project is built in Godot Game engine while in China. The project was an exploratory prototype to assist in teaching English/Chinese where the AI must determine when to switch language to assist a student without explressly being told to or being provided rules. This was used as a platform for exploring AI intuition and how this can vary by model and based on system prompt and chat history.  
 
+**LLM adventure farm**
+---
+This Unreal Engine project explores different methods of allowing a generative AI to interpret teh game world. They react to triggers and game state such as water leaking out of an empty bucket, and the quality of water. This project forms a simple treasure hunt with multiple options. The main feature is to allow the LLM to control teh NPC dialogue and react to game state.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
