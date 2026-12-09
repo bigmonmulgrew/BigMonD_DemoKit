@@ -131,6 +131,10 @@ This is a simple twin stick shooter game inspired by the Stardew Valley mini gam
 ---
 This project is a teaching sample used to show building the same project in C#, python and Unity (also wuith C#). The project is commented and includes notes on extending or modifying the project and discussions of how different elements are handled. 
 
+**Solar System**
+---
+A scale model of the solar system in Unity including syncronised orbits and child bodies. Beware the scale makes objects difficult to see when zoomed out far enough to see more than one object.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
