@@ -118,6 +118,10 @@ This is a VR project designed for stroke survivors. The original brief targets u
 
 It also included a VR widget which allows quick building of XR user interfacfe which can be shot to activvate and for developers mimics the setup of a unioty Button.
 
+**Music**
+---
+This project contains an audio processing toolkit that processes any audio file into a set of sequenced events. Music is not required but this was the original design intent. The project includes an extremely simple demonstration of frame by frame event activation using processed sequences. The event sequence can esily be setup to trigger many different event systems to create audio reactive systems that are deterministic but unique to each different audio composition.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
