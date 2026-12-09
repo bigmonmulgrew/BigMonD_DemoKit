@@ -47,6 +47,10 @@ Tools included in this repository.
 **ToDo App** – This is a simple todo list application. What makes this unique is its network syncronisation method which is as much the point of this app as the ToDo lists. Lists have three privacy settings, local only, preview only and public. Local only does not display on network browse. Preview shows the list with some basic info, allowing someone to request access. Public allows complete access. Once a user has a list this list will sync with any other users with access on the same network. Nothing is ever fully online, although that is a feature under consideration. This allows data to update as staff are in proximity to each other without travelling online. Two staff that share the same network in a coffee shop will sync any shared lists.
 
 **Camera Focus Test** 
-![Camera focus test](images/CameraFocusTest.jpg)
+
+![Camera focus test](Images/CameraFocusTest.jpg)
 
 This application is an experiment in providing and easy and flexible way to offset the camera at different points in the arc as it moves around a character. It includes visualisations for the current camera focus (green) and the current camera position (red)
+
+**DerbyGPT 3**
+![DerbyGPT3](images
