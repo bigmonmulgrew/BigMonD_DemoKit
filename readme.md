@@ -41,7 +41,9 @@ Takes an existing material and creates a set of material instances based on a pr
 <p align="center"><img src="Images/MinMaxRange.jpg" alt="Min/Max Range" width="500"></p>
 A simple wrapper for two other variables if regularly working with them in pairs as a min and max. Includes editor widgets to improve UI. Currently supports int, float, vector2, vector3.
 
-**XR Auto Camera** – Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
+**XR Auto Camera**
+<p align="center"><img src="Images/XRautoCamera.jpg" alt="XR auto camera setup" width="500"></p>
+Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
 
 **Automated Lighting Baking** – Allow Shadowing of local geometry around a light such as the lamp shade to be baked and then applied in a way it appears realtime in engine. Includes tools to automate parts of the process while allowing finer grained control where needed
 
