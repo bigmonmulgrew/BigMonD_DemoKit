@@ -53,6 +53,7 @@ Tools included in this repository.
 This application is an experiment in providing and easy and flexible way to offset the camera at different points in the arc as it moves around a character. It includes visualisations for the current camera focus (green) and the current camera position (red)
 
 **DerbyGPT 3**
+
 DerbyGPT 3 is the third iteration of an Ai personality framework designed to integrate LLMs into different context including social settings, group chat, videogames and many more. This version includes a personality builder allowing for quick and easy edits to personality profiles and includes an API to allow easy integration into any application.
 
 **Title**
