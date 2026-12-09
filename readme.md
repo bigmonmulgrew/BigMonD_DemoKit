@@ -105,6 +105,7 @@ This application is an experiment in providing and easy and flexible way to offs
 
 **DerbyGPT 3**
 ---
+<p align="center"><img src="Images/AIGroupChat.png" alt="DerbyGPT AI Group Chat Web interface" width="500"></p>
 DerbyGPT 3 is the third iteration of an Ai personality framework designed to integrate LLMs into different context including social settings, group chat, videogames and many more. This version includes a personality builder allowing for quick and easy edits to personality profiles and includes an API to allow easy integration into any application.
 
 **Title**
