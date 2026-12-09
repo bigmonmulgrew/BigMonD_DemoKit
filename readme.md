@@ -41,3 +41,5 @@ Tools included in this repository.
 **3LM BigMonD** – This an extension of my 3LM template which extends it for my own daily needs including multiple model selection, agentic flows, out of hours task processing including time budgeting, file workspace, tool calls, local and online database storage, shared user projects and different RAG testing options.
 
 **Lexical Analysis** – This project provides a toolkit to analyse text conversations and produce reporting and analytics to allow measurement and comparison of the types, strength and styles or relationships between participants.
+
+**Play For Freedom** – This project was the result of a personal challenge. Using unfamiliar tools I was building a working prototype on a live Twitch stream. The game is a twin stick shooter with multiplayer support. The full videos and timelapses are on YouTube and can be found here [https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI](https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI)
