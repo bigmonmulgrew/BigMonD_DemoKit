@@ -6,10 +6,7 @@ rem Pass this file's full path to PowerShell, which runs the code below the mark
 rem The exit command returns its status to the caller and ends the batch portion.
 set "PORTFOLIO_SCRIPT=%~f0"
 powershell.exe -NoProfile -Command "$s = [IO.File]::ReadAllText($env:PORTFOLIO_SCRIPT); & ([ScriptBlock]::Create(($s -split '(?m)^# POWERSHELL\r?$', 2)[1]))"
-set "update_status=%errorlevel%"
-echo(
-pause
-exit /b %update_status%
+exit /b %errorlevel%
 
 # POWERSHELL
 $ErrorActionPreference = 'Stop'
@@ -94,7 +91,7 @@ function Select-Items($items, $label, $zeroLabel, $prompt, [switch]$PickFolder) 
 
         Write-Host ''
         Write-Host "  0  $zeroLabel"
-        Write-Host '<< First    < Previous    > Next    >> Last    Q Quit'
+        Write-Host '<< First    < Previous    > Next    >> Last    Q Cancel'
 
         $choice = Read-Host $prompt
         if ($null -eq $choice) {
@@ -238,25 +235,21 @@ function Publish-Portfolio($pushRequested) {
     }
 }
 
-# Main workflow
-try {
-    # Resolve project paths from the script folder, even when launched elsewhere.
-    Set-Location -LiteralPath (Split-Path -LiteralPath $env:PORTFOLIO_SCRIPT)
+# Run one action with a fresh copy of the project list.
+function Invoke-MenuAction($action) {
     $projects = @()
     if (Test-Path -LiteralPath 'SubprojectsList.txt') { $projects = @(Read-Projects) }
 
-    $action = Select-Action
-    if (!$action) { exit 0 }
     if ($action -eq 'Add new submodule') {
         Add-PortfolioSubmodule $projects
-        exit 0
+        return
     }
     if (!$projects.Count) { throw 'There are no listed projects. Choose Add new submodule first.' }
 
     Write-Host "`nSelected action: $action"
     $selected = @(Select-Items $projects 'Projects' 'All projects' 'Choose a project for this action')
     if (!$selected.Count) {
-        exit 0
+        return
     }
 
     $paths = @($selected | ForEach-Object { $_.Path })
@@ -293,7 +286,7 @@ try {
     }
 
     # Deinitializing alone requires no portfolio commit or push.
-    if ($action -eq 'deinit') { exit 0 }
+    if ($action -eq 'deinit') { return }
 
     # Stage the selected pointers after every requested update has succeeded.
     Write-Heading 'Save portfolio links'
@@ -327,9 +320,23 @@ try {
     }
 
     Publish-Portfolio $pushRequested
-    exit 0
-} catch {
-    [Console]::Error.WriteLine()
-    [Console]::Error.WriteLine("Error: $($_.Exception.Message)")
-    exit 1
+}
+
+# Leave the output visible until the user is ready for the next action.
+while ($true) {
+    $action = Select-Action
+    if (!$action) { exit 0 }
+
+    try {
+        Set-Location -LiteralPath (Split-Path -LiteralPath $env:PORTFOLIO_SCRIPT)
+        Invoke-MenuAction $action
+    } catch {
+        [Console]::Error.WriteLine()
+        [Console]::Error.WriteLine("Error: $($_.Exception.Message)")
+    }
+
+    Write-Host ''
+    Write-Host 'Press any key to return to the main menu . . .'
+    [void][Console]::ReadKey($true)
+    Clear-Host
 }
