@@ -39,3 +39,5 @@ Tools included in this repository.
 **3LM Template** – This is a starter research prototype created to reduce the work needed to setup a local large language model. It contains a docker stack and some automation tools to make setup trivial. It includes a web interface to talk to the LLM. The app also has comments in two places to suggest ideal palaces to insert additional processing. It works out of the box to get a local agent working in a web interface.
 
 **3LM BigMonD** – This an extension of my 3LM template which extends it for my own daily needs including multiple model selection, agentic flows, out of hours task processing including time budgeting, file workspace, tool calls, local and online database storage, shared user projects and different RAG testing options.
+
+**Lexical Analysis** – This project provides a toolkit to analyse text conversations and produce reporting and analytics to allow measurement and comparison of the types, strength and styles or relationships between participants.
