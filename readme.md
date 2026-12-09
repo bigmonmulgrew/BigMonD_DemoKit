@@ -122,6 +122,11 @@ It also included a VR widget which allows quick building of XR user interfacfe w
 ---
 This project contains an audio processing toolkit that processes any audio file into a set of sequenced events. Music is not required but this was the original design intent. The project includes an extremely simple demonstration of frame by frame event activation using processed sequences. The event sequence can esily be setup to trigger many different event systems to create audio reactive systems that are deterministic but unique to each different audio composition.
 
+**Journey of The Farmer king**
+---
+<p align="center"><img src="Images/JourneyOfTheFarmerKing.jpg" alt="text" width="500"></p>
+This is a simple twin stick shooter game inspired by the Stardew Valley mini game Journey of the Prairie King. It includes an online leaderboard to encourage competition. It was also used as reference while I was teaching first year Games programming at University in 2026.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
