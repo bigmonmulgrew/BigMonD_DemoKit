@@ -10,3 +10,6 @@
 [submodule "OtherProjects/Audio-Vocial-Processing"]
 	path = OtherProjects/Audio-Vocial-Processing
 	url = https://github.com/bigmonmulgrew/Audio-Vocial-Processing.git
+[submodule "WebProjects/Local-LLM-project"]
+	path = WebProjects/Local-LLM-project
+	url = https://github.com/bigmonmulgrew/Local-LLM-project.git

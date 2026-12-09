@@ -8,3 +8,4 @@
 "Automated Lighting Baking" UnityProjects\SpookyLighting
 "University Events Viewer"  WebProjects\UniversityEventsViewer
 "Artificial Audio Sampling"  "OtherProjects/Audio-Vocial-Processing"
+"3LM Template"  "WebProjects/Local-LLM-project"
