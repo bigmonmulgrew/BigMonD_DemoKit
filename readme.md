@@ -8,7 +8,7 @@ See folder **BigMonD\_DemoKit** for the Unity project. Projects imported from ex
 
 Most of the submodules linked are public but since this portfolio also doubles as my own demo toolkit some submodules are private
 
-All tools have comments that make it clear where a developer is likley to need to make changes or call APIs. For Unity projects each tool provides one or more scene and object examples showing the simplest way to setup the tool as well as other common anticipated uses. 
+All tools have comments that make it clear where a developer is likley to need to make changes or call APIs. For Unity projects each tool provides one or more scene and object examples showing the simplest way to setup the tool as well as other common anticipated uses.
 
 Tools included in this repository.
 
@@ -43,3 +43,5 @@ Tools included in this repository.
 **Lexical Analysis** – This project provides a toolkit to analyse text conversations and produce reporting and analytics to allow measurement and comparison of the types, strength and styles or relationships between participants.
 
 **Play For Freedom** – This project was the result of a personal challenge. Using unfamiliar tools I was building a working prototype on a live Twitch stream. The game is a twin stick shooter with multiplayer support. The full videos and timelapses are on YouTube and can be found here [https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI](https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI)
+
+**ToDo App** – This is a simple todo list application. What makes this unique is its network syncronisation method which is as much the point of this app as the ToDo lists. Lists have three privacy settings, local only, preview only and public. Local only does not display on network browse. Preview shows the list with some basic info, allowing someone to request access. Public allows complete access. Once a user has a list this list will sync with any other users with access on the same network. Nothing is ever fully online, although that is a feature under consideration. This allows data to update as staff are in proximity to each other without travelling online. Two staff that share the same network in a coffee shop will sync any shared lists.
