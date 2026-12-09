@@ -20,3 +20,4 @@
 "VR Stroke GRASP"  "UnityProjects/AbstractVR"
 "Music, Audio sequence Processing"  "UnityProjects/Music"
 "Journey Of The Farmer King"  "UnityProjects/Journey-of-The-Farmer-King"
+"Hex Grid Teaching Sample"  "OtherProjects/HexGridTeachingSample"

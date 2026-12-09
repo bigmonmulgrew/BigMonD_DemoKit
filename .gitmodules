@@ -46,3 +46,6 @@
 [submodule "UnityProjects/Journey-of-The-Farmer-King"]
 	path = UnityProjects/Journey-of-The-Farmer-King
 	url = https://github.com/bigmonmulgrew/Journey-of-The-Farmer-King.git
+[submodule "OtherProjects/HexGridTeachingSample"]
+	path = OtherProjects/HexGridTeachingSample
+	url = https://github.com/bigmonmulgrew/HexGridTeachingSample.git
