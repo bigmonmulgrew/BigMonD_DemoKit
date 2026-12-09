@@ -48,7 +48,7 @@ Tools included in this repository.
 
 **Camera Focus Test** 
 
-![Camera focus test](Images/CameraFocusTest.jpg)
+<img src="Images/CameraFocusText.jpg" alt="Screenshot showing the camera focus text" width="500">
 
 This application is an experiment in providing and easy and flexible way to offset the camera at different points in the arc as it moves around a character. It includes visualisations for the current camera focus (green) and the current camera position (red)
 
