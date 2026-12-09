@@ -52,3 +52,6 @@
 [submodule "UnityProjects/SolarSystem"]
 	path = UnityProjects/SolarSystem
 	url = https://github.com/bigmonmulgrew/SolarSystem.git
+[submodule "UnityProjects/Unity-Procedural-planet-mesh"]
+	path = UnityProjects/Unity-Procedural-planet-mesh
+	url = https://github.com/bigmonmulgrew/Unity-Procedural-planet-mesh.git

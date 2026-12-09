@@ -22,3 +22,4 @@
 "Journey Of The Farmer King"  "UnityProjects/Journey-of-The-Farmer-King"
 "Hex Grid Teaching Sample"  "OtherProjects/HexGridTeachingSample"
 "Solar System"  "UnityProjects/SolarSystem"
+"Procedural Planet"  "UnityProjects/Unity-Procedural-planet-mesh"
