@@ -143,6 +143,10 @@ This is an experiment in generating a runtime modifyable planet mesh similar to 
 ---
 This project demonstrates the minimum viable product of setting up a custom relay server, without any filtering or discovery. All players see all players in one instance of the game.
 
+**DerbyGPT China**
+---
+This project is built in Godot Game engine while in China. The project was an exploratory prototype to assist in teaching English/Chinese where the AI must determine when to switch language to assist a student without explressly being told to or being provided rules. This was used as a platform for exploring AI intuition and how this can vary by model and based on system prompt and chat history.  
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
