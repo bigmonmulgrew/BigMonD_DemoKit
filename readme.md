@@ -45,9 +45,12 @@ A simple wrapper for two other variables if regularly working with them in pairs
 <p align="center"><img src="Images/XRautoCamera.jpg" alt="XR auto camera setup" width="500"></p>
 Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
 
-**Automated Lighting Baking** – Allow Shadowing of local geometry around a light such as the lamp shade to be baked and then applied in a way it appears realtime in engine. Includes tools to automate parts of the process while allowing finer grained control where needed
+**Automated Lighting Baking**
+<p align="center"><img src="Images/AutomaticLightBaking.jpg" alt="Automated Light Baking" width="500"></p> – Allow Shadowing of local geometry around a light such as the lamp shade to be baked and then applied in a way it appears realtime in engine. Includes tools to automate parts of the process while allowing finer grained control where needed
 
-**Real World Map Generator** – Pulls data from ordinance survey and other free online APIs to build a 3D representation of the real world. This is a MVP proof of concept for several future projects that use automated map building or augmented reality.
+**Real World Map Generator**
+<p align="center"><img src="Images/BuildTownGreybox.jpg" alt="Build Town Greybox" width="500"></p>
+Pulls data from ordinance survey and other free online APIs to build a 3D representation of the real world. This is a MVP proof of concept for several future projects that use automated map building or augmented reality.
 
 **Artificial Audio Sampling** – This project builds a library of audio samples with different characteristics, allowing a specified resolution/accuracy. This library can then be used to process a real audio file and create a new one built from entirely artificial and prerecorded audio samples. Using a high resolution library these are indistinguishable to the average user on standard audio equipment. This provides no practical function on its own and exists to allow easy experimentation with different methods of creating artificial audio or distorting audio to make it sound artificial while maintaining the human ability to add emotion to the delivery.
 
