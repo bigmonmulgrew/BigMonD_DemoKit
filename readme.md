@@ -139,6 +139,10 @@ A scale model of the solar system in Unity including syncronised orbits and chil
 ---
 This is an experiment in generating a runtime modifyable planet mesh similar to that used the in 3D version of the polulous game.
 
+**Unity Relay MVP**
+---
+This project demonstrates the minimum viable product of setting up a custom relay server, without any filtering or discovery. All players see all players in one instance of the game.
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
