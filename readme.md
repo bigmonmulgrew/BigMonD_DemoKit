@@ -108,11 +108,15 @@ This application is an experiment in providing and easy and flexible way to offs
 <p align="center"><img src="Images/AIGroupChat.png" alt="DerbyGPT AI Group Chat Web interface" width="500"></p>
 DerbyGPT 3 is the third iteration of an Ai personality framework designed to integrate LLMs into different context including social settings, group chat, videogames and many more. This version includes a personality builder allowing for quick and easy edits to personality profiles and includes an API to allow easy integration into any application.
 
-AI System Prep and reporting Tool
-
 **AI System Prep and reporting Tool**
 ---
 This toolkit scans a system for several different types of AI inference hardware including Nvidia CUDA compatible GPU, AMD NPU and general CPU. It then configures all the necessary libraries, benchmarks the system and reports what is available and detailed system spec and setup details. A line by line installation guide is also included as reference for users needing to make changes as they run through the installation.
+
+**VR Stroke GRASP**
+---
+This is a VR project designed for stroke survivors. The original brief targets users with restricted mobility and aims to create a game, or game based experience which users can engage with post stroke. This project explores going beyond that to extremely restricted users. The project starts and appears to be a simple shooting range but integrates three methods of aiming that require spatial tracking and aims to engage the parts of the brain responsible for movement and spatial reasoning.
+
+It also included a VR widget which allows quick building of XR user interfacfe which can be shot to activvate and for developers mimics the setup of a unioty Button.
 
 **Title**
 ---
