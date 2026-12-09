@@ -7,11 +7,19 @@ rem The exit command returns its status to the caller and ends the batch portion
 set "PORTFOLIO_SCRIPT=%~f0"
 powershell.exe -NoProfile -Command "$s = [IO.File]::ReadAllText($env:PORTFOLIO_SCRIPT); & ([ScriptBlock]::Create(($s -split '(?m)^# POWERSHELL\r?$', 2)[1]))"
 set "update_status=%errorlevel%"
+echo(
 pause
 exit /b %update_status%
 
 # POWERSHELL
 $ErrorActionPreference = 'Stop'
+
+# Keep headings on the console so they never become part of a menu selection.
+function Write-Heading($title) {
+    Write-Host ''
+    Write-Host $title
+    Write-Host ('-' * $title.Length)
+}
 
 # Project list
 # Keep SubprojectsList.txt beside this script. Use one name and relative path per line.
@@ -43,7 +51,7 @@ function Read-Projects {
 
 # Pick the operation first so the same project menu serves all three actions.
 function Select-Action {
-    Write-Host 'Manage Subprojects'
+    Write-Heading 'Manage Subprojects'
     Write-Host 'Choose an action, then choose one project or all projects.'
     Write-Host ''
     Write-Host '1. Update/Init - Update to the latest tracked version and keep the files locally.'
@@ -76,11 +84,12 @@ function Select-Projects($projects) {
         $first = ($page - 1) * $pageSize + 1
         $last = [Math]::Min($first + $pageSize - 1, $count)
 
-        Write-Host "`nProjects $first-$last of $count   |   Page $page of $pages"
+        Write-Heading "Projects $first-$last of $count   |   Page $page of $pages"
         for ($i = $first; $i -le $last; $i++) {
             Write-Host ('{0,3}  {1}' -f $i, $projects[$i - 1].Name)
         }
 
+        Write-Host ''
         Write-Host '  0  All projects'
         Write-Host '<< First    < Previous    > Next    >> Last    Q Quit'
 
@@ -143,7 +152,10 @@ try {
     }
 
     $paths = @($selected | ForEach-Object { $_.Path })
+    $projectNumber = 0
     foreach ($project in $selected) {
+        $projectNumber++
+        Write-Heading "[$projectNumber/$($selected.Count)] $($project.Name) | $action"
         $path = $project.Path
 
         # Git mode 160000 identifies a submodule pointer. Stage 0 means the index has a resolved entry.
@@ -160,21 +172,23 @@ try {
         }
 
         # --init also handles a fresh clone. --remote follows the configured branch.
-        Write-Host "Updating $($project.Name) ($path)"
+        Write-Host "Updating $path"
         git --literal-pathspecs submodule update --init --remote --checkout -- $path
         if ($LASTEXITCODE -ne 0) {
             throw "Update failed for '$path'."
         }
 
         # Confirm that the downloaded checkout resolves to a commit.
-        git -C $path rev-parse --verify 'HEAD^{commit}'
+        $commit = git -C $path rev-parse --verify 'HEAD^{commit}'
         if ($LASTEXITCODE -ne 0) { throw "Could not verify the checkout at '$path'." }
+        Write-Host "Verified commit: $commit"
     }
 
     # Deinitializing alone requires no portfolio commit or push.
     if ($action -eq 'deinit') { exit 0 }
 
     # Stage the selected pointers after every requested update has succeeded.
+    Write-Heading 'Save portfolio links'
     git --literal-pathspecs add -- @paths
     if ($LASTEXITCODE -ne 0) {
         throw 'Could not stage the selected submodules.'
@@ -194,19 +208,24 @@ try {
         default { throw 'Could not compare the selected submodule pointers.' }
     }
 
+    Write-Heading 'Review before pushing'
     Write-Host 'The files are ready. You can test them in another window before answering.'
     if ($action -eq 'Update only') {
         Write-Host 'After you answer, temporary checkouts will be removed for either choice.'
     }
+    Write-Host ''
     $answer = Read-Host 'Push the portfolio branch, including any pending commits? [y/N]'
     $pushRequested = "$answer".Trim() -in @('y', 'yes')
 
     if ($action -eq 'Update only') {
+        Write-Heading 'Remove temporary checkouts'
         foreach ($project in $selected) {
+            Write-Host ''
             Remove-Checkout $project
         }
     }
 
+    Write-Heading 'Portfolio push'
     if ($pushRequested) {
         git push
         if ($LASTEXITCODE -ne 0) { throw 'Push failed. Local commits are available to retry.' }
@@ -215,6 +234,7 @@ try {
     }
     exit 0
 } catch {
-    [Console]::Error.WriteLine($_.Exception.Message)
+    [Console]::Error.WriteLine()
+    [Console]::Error.WriteLine("Error: $($_.Exception.Message)")
     exit 1
 }
