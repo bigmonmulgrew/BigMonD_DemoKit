@@ -37,3 +37,6 @@
 [submodule "WebProjects/Year3-Frontiers-of-AI"]
 	path = WebProjects/Year3-Frontiers-of-AI
 	url = https://github.com/bigmonmulgrew/Year3-Frontiers-of-AI.git
+[submodule "UnityProjects/AbstractVR"]
+	path = UnityProjects/AbstractVR
+	url = https://github.com/bigmonmulgrew/AbstractVR.git
