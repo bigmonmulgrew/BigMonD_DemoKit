@@ -191,7 +191,26 @@ function Add-PortfolioSubmodule($projects) {
     $priorChanges = @(git status --porcelain -- .gitmodules $list)
     if ($LASTEXITCODE -ne 0) { throw 'Could not check the portfolio files.' }
 
-    git submodule add -- $url $path
+    # A failed checkout can leave the child repository in the parent's Git directory.
+    # Reuse only a matching cache at an untracked, non-ignored destination.
+    $cache = git rev-parse --git-path "modules/$path"
+    if ($LASTEXITCODE -ne 0) { throw 'Could not locate the submodule cache.' }
+    $addOptions = @()
+    if (Test-Path -LiteralPath $cache) {
+        $cacheConfig = Join-Path $cache 'config'
+        $origin = @(git config --file $cacheConfig --get-all remote.origin.url)
+        if ($LASTEXITCODE -ne 0 -or $origin.Count -ne 1 -or $origin[0] -cne $url) {
+            throw "The cached origin for '$path' does not match the entered URL. Check the URL before retrying."
+        }
+        $tracked = @(git --literal-pathspecs ls-files -- $path)
+        if ($LASTEXITCODE -ne 0 -or $tracked.Count) { throw "Cannot reuse the cache at tracked path '$path'." }
+        git check-ignore --quiet -- $path
+        if ($LASTEXITCODE -ne 1) { throw "Cannot reuse the cache at '$path'. Check the portfolio ignore rules." }
+
+        Write-Host 'Found the matching cached repository. Git will reuse it for this checkout.'
+        $addOptions = @('--force')
+    }
+    git submodule add @addOptions -- $url $path
     if ($LASTEXITCODE -ne 0) { throw "Git could not add '$path'. The list was not changed." }
 
     # The old last entry might not end in a newline. Keep it on its own line.
