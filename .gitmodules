@@ -43,3 +43,6 @@
 [submodule "UnityProjects/Music"]
 	path = UnityProjects/Music
 	url = https://github.com/bigmonmulgrew/Music.git
+[submodule "UnityProjects/Journey-of-The-Farmer-King"]
+	path = UnityProjects/Journey-of-The-Farmer-King
+	url = https://github.com/bigmonmulgrew/Journey-of-The-Farmer-King.git
