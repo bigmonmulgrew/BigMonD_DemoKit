@@ -138,7 +138,7 @@ function Remove-Checkout($project) {
 
 # Folder names are compared without regard to case.
 Set-Variable -Name ExcludedFolders -Option Constant -Value @(
-    'BigMonD_DemoKit', 'Documentation', 'readme', 'UnityPackages'
+    'BigMonD_DemoKit', 'Documentation', 'readme', 'UnityPackages', 'Images'
 )
 
 function Test-FolderName([string]$name) {
