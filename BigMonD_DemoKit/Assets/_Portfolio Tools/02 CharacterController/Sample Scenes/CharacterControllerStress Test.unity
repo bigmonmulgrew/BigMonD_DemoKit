@@ -4029,7 +4029,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyPrefab: {fileID: 5986877557786855909, guid: 82f0ed2fe503bd549a75a225e83392e7, type: 3}
-  count: 100
+  count: 200
 --- !u!1 &1289057678
 GameObject:
   m_ObjectHideFlags: 0

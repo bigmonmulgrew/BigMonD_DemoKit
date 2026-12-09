@@ -29,7 +29,9 @@ Attaches to an audio source applies randomised variation to the sound as the aud
 <p align="center"><img src="Images/CharacterController.jpg" alt="CharacterController Demonstration" width="500"></p>
 A modular Character controller system. In terms of featuer density sits between the Unity Starter assets character controller and the Unreal Engine character controller. Utilises a modular interface system to reduce overhead while still allowing a wide range of features. Includes multi threading taking some small inspiration from Unity’s ECS and DOTS. Tested with thousands of characters.
 
-**Proc Gen System** – A system which builds a multi branch procedurally generated path of rooms. Supports many different methods of linking rooms together to increase the number of variations using the same number of assets and allow significant shape visibility. Includes a bread crumbing system for games that include it and generation throttling both for performance if hiding it or as an interesting visualisation to show the player.
+**Proc Gen System**
+<p align="center"><img src="Images/ProcGenSystem.jpg" alt="Procedural Generation System Demonstration" width="500"></p>
+A system which builds a multi branch procedurally generated path of rooms. Supports many different methods of linking rooms together to increase the number of variations using the same number of assets and allow significant shape visibility. Includes a bread crumbing system for games that include it and generation throttling both for performance if hiding it or as an interesting visualisation to show the player.
 
 **Utils: Material Manager** – Takes an existing material and creates a set of material instances based on a predefined colour palette. Allows you to configure your own palettes with different numbers of colours. Use to create quick colour alternatives of materials.
 
