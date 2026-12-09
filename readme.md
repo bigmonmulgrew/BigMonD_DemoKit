@@ -1,10 +1,10 @@
 This repository serves as a protfolio for David Mulgrew, otherwise known as BigMonMulgrew or BigMonD.
 
-Many projects are linked as Git submodules and are not downloaded automatically.
+Many projects are linked as Git submodules and are not downloaded automatically. Run **MANAGE\_SUBMODULES.bat** to download and manage these
 
-The main attraction is a Unity project that can be found in the folder **BigMonD\_DemoKit** which ccontains a collection of tools available for Unity Engine. For individual tool readme check the readme folder for a more detailed description.
+The main attraction is a Unity project that can be found in the folder **BigMonD\_DemoKit** which contains a collection of tools available for Unity Engine. This is not a submodule and is always downloaded. For individual tool readme check the readme folder for a more detailed description.
 
-See folder BigMonD\_DemoKit for the Unity project. Projects imported for
+See folder **BigMonD\_DemoKit** for the Unity project. Projects imported for
 
 All tools are commented at points of developer integration with instructions and provide scene and object samples. If there are no comments it is not intended that the tool be edited.
 
