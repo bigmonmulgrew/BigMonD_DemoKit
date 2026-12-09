@@ -55,3 +55,6 @@
 [submodule "UnityProjects/Unity-Procedural-planet-mesh"]
 	path = UnityProjects/Unity-Procedural-planet-mesh
 	url = https://github.com/bigmonmulgrew/Unity-Procedural-planet-mesh.git
+[submodule "WebProjects/UnityRelayMVP"]
+	path = WebProjects/UnityRelayMVP
+	url = https://github.com/bigmonmulgrew/UnityRelayMVP.git
