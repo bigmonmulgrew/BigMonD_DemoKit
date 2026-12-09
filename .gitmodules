@@ -22,3 +22,6 @@
 [submodule "UnityProjects/PlayForFreedom"]
 	path = UnityProjects/PlayForFreedom
 	url = https://github.com/bigmonmulgrew/PlayForFreedom.git
+[submodule "WebProjects/todoApp"]
+	path = WebProjects/todoApp
+	url = https://github.com/bigmonmulgrew/todoApp.git
