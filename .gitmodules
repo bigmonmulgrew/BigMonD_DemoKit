@@ -19,3 +19,6 @@
 [submodule "WebProjects/Year3Dis-Lexical-Analysis"]
 	path = WebProjects/Year3Dis-Lexical-Analysis
 	url = https://github.com/bigmonmulgrew/Year3Dis-Lexical-Analysis.git
+[submodule "UnityProjects/PlayForFreedom"]
+	path = UnityProjects/PlayForFreedom
+	url = https://github.com/bigmonmulgrew/PlayForFreedom.git
