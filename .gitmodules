@@ -58,3 +58,6 @@
 [submodule "WebProjects/UnityRelayMVP"]
 	path = WebProjects/UnityRelayMVP
 	url = https://github.com/bigmonmulgrew/UnityRelayMVP.git
+[submodule "OtherProjects/derbygptchina"]
+	path = OtherProjects/derbygptchina
+	url = https://github.com/bigmonmulgrew/derbygptchina.git

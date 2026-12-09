@@ -24,3 +24,4 @@
 "Solar System"  "UnityProjects/SolarSystem"
 "Procedural Planet"  "UnityProjects/Unity-Procedural-planet-mesh"
 "Unity Relay Server MVP"  "WebProjects/UnityRelayMVP"
+"DerbyGPT China"  "OtherProjects/derbygptchina"
