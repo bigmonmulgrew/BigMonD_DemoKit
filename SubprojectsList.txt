@@ -13,3 +13,4 @@
 "Lexical Analysis"  "WebProjects/Year3Dis-Lexical-Analysis"
 "Play For Freedom"  "UnityProjects/PlayForFreedom"
 "TODO app"  "WebProjects/todoApp"
+"Camera Focus Test"  "UnityProjects/CameraFocusTest"

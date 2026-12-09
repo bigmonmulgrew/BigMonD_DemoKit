@@ -25,3 +25,6 @@
 [submodule "WebProjects/todoApp"]
 	path = WebProjects/todoApp
 	url = https://github.com/bigmonmulgrew/todoApp.git
+[submodule "UnityProjects/CameraFocusTest"]
+	path = UnityProjects/CameraFocusTest
+	url = https://github.com/bigmonmulgrew/CameraFocusTest.git
