@@ -17,6 +17,9 @@ public class ObjectExample : MonoBehaviour
         // Used just like Debug.Log() with some additional options.
         Debugger.Log("Please Visit https://github.com/bigmonmulgrew/UnityRemoteLogServer for the server side app"); // Defaults to log level 2
         // Debug.Log("Hello");
+        Debugger.LogWarning("This is an example of sending a warning to the remote debugger");
+
+        Debugger.LogError("This is an example of sending an error to the remote debugger");
 
     }
 
