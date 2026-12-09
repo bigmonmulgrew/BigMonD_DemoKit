@@ -13,12 +13,14 @@ All tools have comments that make it clear where a developer is likley to need t
 Tools included in this repository.
 
 **Utils: Debugger**
-<p align="center"><img src="Images/UnityRemoteDebugger.jpg" alt="text" width="500"></p>
+<p align="center"><img src="Images/UnityRemoteDebugger.jpg" alt="unity remote debugger web view." width="500"></p>
 Extends Unity's Debugging toolkit to give more options including file, screen and remote logging. Also triggers Unity’s own debug logger for consistency.
 
 **Utils: Pool Manager** – An object pooling system. Similar to Unity’s pool manager system but includes an experimental prototype to build pools dynamically based on object configuration allowing non-prefabbed objects with duplicates to be pooled.
 
-**ReadMe box** – A component that adds a small readme field to gameobjects which sorts automatically to the top, just under transform. This allows notes to be left for other developers and improves the visibility
+**ReadMe box**
+<p align="center"><img src="Images/ReadmeBox.jpg" alt="Readme box demonstration" width="500"></p>
+A component that adds a small readme field to gameobjects which sorts automatically to the top, just under transform. This allows notes to be left for other developers and improves the visibility
 
 **Audio Randomiser** - Attaches to an audio source applies randomised variation to the sound as the audio plays creating a simple randomised distortion.
 
