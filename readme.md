@@ -91,6 +91,7 @@ This project provides a toolkit to analyse text conversations and produce report
 
 **Play For Freedom**
 ---
+<p align="center"><img src="Images/PlayForFreedom.jpg" alt="PlayForFreedom game demo" width="500"></p>
 This project was the result of a personal challenge. Using unfamiliar tools I was building a working prototype on a live Twitch stream. The game is a twin stick shooter with multiplayer support. The full videos and timelapses are on YouTube and can be found here [https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI](https://www.youtube.com/playlist?list=PLJAJ1CAiN5AI)
 
 **ToDo App**
