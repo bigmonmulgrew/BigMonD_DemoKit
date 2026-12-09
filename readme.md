@@ -86,6 +86,7 @@ This an extension of my 3LM template which extends it for my own daily needs inc
 
 **Lexical Analysis**
 ---
+<p align="center"><img src="Images/LexicalAnalysisExample.jpg" alt="Lexical Analysis Language Style Matching example" width="500"></p>
 This project provides a toolkit to analyse text conversations and produce reporting and analytics to allow measurement and comparison of the types, strength and styles or relationships between participants.
 
 **Play For Freedom**
