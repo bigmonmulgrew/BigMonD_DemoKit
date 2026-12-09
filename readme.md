@@ -127,6 +127,10 @@ This project contains an audio processing toolkit that processes any audio file 
 <p align="center"><img src="Images/JourneyOfTheFarmerKing.jpg" alt="text" width="500"></p>
 This is a simple twin stick shooter game inspired by the Stardew Valley mini game Journey of the Prairie King. It includes an online leaderboard to encourage competition. It was also used as reference while I was teaching first year Games programming at University in 2026.
 
+**Hex Grid Teaching Sample**
+---
+This project is a teaching sample used to show building the same project in C#, python and Unity (also wuith C#). The project is commented and includes notes on extending or modifying the project and discussions of how different elements are handled. 
+
 **Title**
 ---
 <p align="center"><img src="Images/name.jpg" alt="text" width="500"></p>
