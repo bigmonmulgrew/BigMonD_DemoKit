@@ -4,11 +4,13 @@ Many projects are linked as Git submodules and are not downloaded automatically.
 
 The main attraction is a Unity project that can be found in the folder **BigMonD\_DemoKit** which contains a collection of tools available for Unity Engine. This is not a submodule and is always downloaded. For individual tool readme check the readme folder for a more detailed description.
 
-See folder **BigMonD\_DemoKit** for the Unity project. Projects imported for
+See folder **BigMonD\_DemoKit** for the Unity project. Projects imported from external repos are added as submodules and will need to be manually downloaded using the Manage Submodules tool.
 
-All tools are commented at points of developer integration with instructions and provide scene and object samples. If there are no comments it is not intended that the tool be edited.
+Most of the submodules linked are public but since this portfolio also doubles as my own demo toolkit some submodules are private
 
-Tools included
+All tools have comments that make it clear where a developer is likley to need to make changes or call APIs. For Unity projects each tool provides one or more scene and object examples showing the simplest way to setup the tool as well as other common anticipated uses. 
+
+Tools included in this repository.
 
 **Utils: Debugger** - Extends Unity's Debugging toolkit to give more options including file, screen and remote logging. Also triggers Unity’s own debug logger for consistency.
 
