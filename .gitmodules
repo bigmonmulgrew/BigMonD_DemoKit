@@ -7,3 +7,6 @@
 [submodule "UnityProjects/SpookyLighting"]
 	path = UnityProjects/SpookyLighting
 	url = https://github.com/bigmonmulgrew/Spooky-Lighting.git
+[submodule "OtherProjects/Audio-Vocial-Processing"]
+	path = OtherProjects/Audio-Vocial-Processing
+	url = https://github.com/bigmonmulgrew/Audio-Vocial-Processing.git
