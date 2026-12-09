@@ -10,3 +10,4 @@
 "Artificial Audio Sampling"  "OtherProjects/Audio-Vocial-Processing"
 "3LM Template"  "WebProjects/Local-LLM-project"
 "3LM BigMonD"  "WebProjects/3LM-BigMonD"
+"Lexical Analysis"  "WebProjects/Year3Dis-Lexical-Analysis"

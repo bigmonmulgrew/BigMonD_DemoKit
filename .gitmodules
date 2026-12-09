@@ -16,3 +16,6 @@
 [submodule "WebProjects/3LM-BigMonD"]
 	path = WebProjects/3LM-BigMonD
 	url = https://github.com/bigmonmulgrew/3LM-BigMonD.git
+[submodule "WebProjects/Year3Dis-Lexical-Analysis"]
+	path = WebProjects/Year3Dis-Lexical-Analysis
+	url = https://github.com/bigmonmulgrew/Year3Dis-Lexical-Analysis.git
