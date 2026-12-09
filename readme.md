@@ -37,7 +37,9 @@ A system which builds a multi branch procedurally generated path of rooms. Suppo
 <p align="center"><img src="Images/MaterialCreator.jpg" alt="Material Creator preview" width="500"></p>
 Takes an existing material and creates a set of material instances based on a predefined colour palette. Allows you to configure your own palettes with different numbers of colours. Use to create quick colour alternatives of materials.
 
-**DataTypes: Range** – A simple wrapper for two other variables if regularly working with them in pairs as a min and max. Includes editor widgets to improve UI. Currently supports int, float, vector2, vector3.
+**DataTypes: Range**
+<p align="center"><img src="Images/MinMaxRange.jpg" alt="Min/Max Range" width="500"></p>
+A simple wrapper for two other variables if regularly working with them in pairs as a min and max. Includes editor widgets to improve UI. Currently supports int, float, vector2, vector3.
 
 **XR Auto Camera** – Attach this script to a normal camera and the camera will be turned into an XR camera at runtime. Use a checkbox to toggle it on and off to select easy debugging on local machine vs XR headset.
 

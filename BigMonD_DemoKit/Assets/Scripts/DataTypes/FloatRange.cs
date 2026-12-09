@@ -14,7 +14,7 @@ namespace BMD.DataTypes
             Max = max;
         }
 
-        public bool Contains(int value) => value >= Min && value <= Max;
+        public bool Contains(float value) => value >= Min && value <= Max;
     }
 
 }
